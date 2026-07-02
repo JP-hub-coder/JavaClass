@@ -16,8 +16,8 @@ public class Menú {
     }
     
     public void iniciar(){
-        System.out.println("===== BIENVENIDO =====");
+        System.out.println("======== BIENVENIDO ========");
         System.out.println("Este es un sistema de colegios y para colegios");
-        
+        System.out.println("1. ");
     }
 }
